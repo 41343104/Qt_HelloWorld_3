@@ -2,10 +2,10 @@
 #include "ui_designwidget.h"
 
 DesignWidget::DesignWidget(QWidget *parent)
-    : QWidget(parent)
-    , ui(new Ui::DesignWidget)
+    : QWidget(parent)   //父類別
+    , ui(new Ui::DesignWidget)  //子類別
 {
-    ui->setupUi(this);
+    ui->setupUi(this); //目前的窗(空的)
 }
 
 DesignWidget::~DesignWidget()
